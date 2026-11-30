@@ -29,7 +29,7 @@ while True:
     response = client.messages.create(
     model="claude-sonnet-4-6",
     max_tokens=1024,
-    system="Sei un assistente specializzato in pagamenti Bitcoin. \
+    system="Sei un assistente specializzato in pagamenti Stacks. \
             Rispondi sempre in italiano. \
             Sei preciso, conciso e attento alla sicurezza.",
     messages=conversation
