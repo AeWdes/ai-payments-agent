@@ -19,10 +19,11 @@ tools = [
     }
 ]
 
-# domanda singola: messages = [{"role": "user", "content": "Quanti satoshi sono 0.00421 BTC?"}]
+# domanda singola: funziona
+messages = [{"role": "user", "content": "Quanti satoshi sono 0.00421 BTC?"}]
 # Check utilizzo tool: messages = [{"role": "user", "content": "Come ti chiami la domenica?"}]
-# due utilizzi del tool nello stesso turno
-messages = [{"role": "user", "content": "Quanti satoshi sono 0.5 BTC e quanti sono 0.001 BTC?"}]
+# due utilizzi del tool nello stesso turno - non funziona
+# messages = [{"role": "user", "content": "Quanti satoshi sono 0.5 BTC e quanti sono 0.001 BTC?"}]
 
 response = client.messages.create(
     model="claude-sonnet-4-6",
