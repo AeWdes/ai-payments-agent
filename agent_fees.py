@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 client = anthropic.Anthropic()
 
-FEES_URL = "https://mempool.space/api/v1/fees/recommended-sbagliato"
+FEES_URL = "https://mempool.space/api/v1/fees/recommended"
 
 # --- La funzione vera: chiama un'API pubblica ---
 def get_bitcoin_fees():
